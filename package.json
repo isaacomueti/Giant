@@ -7,8 +7,8 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "pnpm --filter @giant/web dev",
-    "build": "pnpm -r build",
+    "dev": "node init && pnpm --filter @giant/web dev",
+    "build": "node init && pnpm -r build",
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
     "lint": "eslint . && prettier --check .",
